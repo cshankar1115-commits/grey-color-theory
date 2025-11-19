@@ -21,6 +21,8 @@ This guide covers:
 
 Souce: [Shades of Grey Color](https://colorwikia.com/color-shades/grey/)
 
+<a href="http://example.com/" target="_blank">Hello, world!</a>
+
 
 ## The Psychology of Grey
 

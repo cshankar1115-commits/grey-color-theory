@@ -17,7 +17,10 @@ This guide covers:
 * Palette examples
 * And a few problems that Heroic Inbox or Heroic Knowledge Base can help solve when teams work with color in digital design
 
-Scannable, simple, and packed with visuals, just how most readers prefer.
+![grey color](https://colorwikia.com/wp-content/uploads/2025/05/Velvet-Grey-color.jpg)
+
+Souce: [Shades of Grey Color](https://colorwikia.com/color-shades/grey/)
+
 
 ## The Psychology of Grey
 
